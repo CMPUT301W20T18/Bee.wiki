@@ -4,5 +4,5 @@
 |---	|---	|
 | Product Backlog and Glossary  	|  Yongqin Jian, Yixian Lu	| 
 | User Interface MockUp, Story Board Sequence 	|   Chuqiao Zhang, Lida Ling	| 
-|  Object-Oriented Analysis 	|   	| 
+|  Object-Oriented Analysis 	|   Xiutong Jing 	| 
 
