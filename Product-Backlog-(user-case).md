@@ -83,12 +83,15 @@
 |  **Post condition** 	|   Driver send the rider to the destination| 
 |   **Flow:**		|   	| 
 |   **1.**		|   Driver click the search button to accept the request 	|  
-|   **2.**		|   System will go to the interface of searching which consists a map the riders who sends the active request is indicate on the map and nearest rider	| 
+|   **3.**		|   System will go to the interface of searching which consists a map the riders who sends the active request is indicate on the map and nearest rider	| 
 |   **4.**		|   Driver click the indicator on the map to see the profile of the rider and the suggest payment | 
 |   **5.**		|   if Driver wants to cancel, they can click cancel button 	| 
-|   **5.**		|   System will go back to the profile page 	| 
-|   **5.**		|   if Driver wants to accept request, they can click accept button 	| 
-|   **5.**		|   System will go to the page which consists of   	| 
+|   **6.**		|   System will go back to the profile page 	| 
+|   **7.**		|   if Driver wants to accept request, they can click accept button 	| 
+|   **8.**		|   System will go to the page which consists of  map profile of the rider and suggested payments, the map will show the position and the destination of the rider	| 
+|   **9.**		|  After the trip is finished, the driver click the finished button 	| 
+|   **10.**		|   The system active the QR-Buck scanner function to scan the QR-Bucks to accept the payment 	| 
+|   **11.**		|   After scanning, system will acknowledge driver they have accepted the payment and go back to the profile page to start a new request acceptance	| 
 |   **Exceptions**		|   	| 
 
 
