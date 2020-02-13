@@ -1,6 +1,6 @@
-|   **User Case**	|   **Create/Sign in Profile**	|   
+|   **User Case1**	|   **Create/Sign in Profile**	|   
 |:-:	|---	|
-|  **Actors**	|  User (primary) 	| 
+|  **Roles**	|  User (primary) 	| 
 |   **Goals**	|   User creates/signs in a unique profile, their profile may be divide into driver and rider	|  
 |   **Triggers**	|   User input unique username and password to create/sign in the profile	| 
 |   **Precondition**	|   User knows its username and password	|  
@@ -8,11 +8,28 @@
 |   **Flow:**		|   	| 
 |   **1.**		|   User inputs its username 	| 
 |   **2.**		|   User inputs its password	| 
-|   **3.**		|   user click sign in button, if they do not have a profile, app will first to let them choose between rider and driver, then save the information and create profile	| 
-|   **4.**		|  user click sign in button, if they  have a profile, app will jump to their profile interface 	| 
+|   **3.**		|   user click sign in button| 
+|   **4.**		|   if user do not have a profile, System will first to let them input contact information then let then choose between driver and rider | 
+|   **5.**		|  user input contact information | 
+|   **6.**		|  user click driver/rider button | 
+|   **7.**		| system save the profile and goes to profile interface | 
+|   **8.**		|  if user  have a profile, app will just jump to their profile interface | 
 |   **Exceptions**		|   	| 
 
-|   **User Case**	|   **Create/Sign in Profile**	|   
+
+|   **User Case2**	|   **Edit Profile**	|   
 |:-:	|---	|
-|   **4.**		|   	| 
-|   **3.**		|   	| 
+|  **Actors**	|  User (primary) 	| 
+|   **Goals**	|   User edit profile	|  
+|   **Triggers**	|   User click the edit button to edit its contact information	| 
+|   **Precondition**	|   User knows its new contact information	|  
+|  **Post condition** 	|   User saves the contact information| 
+|   **Flow:**		|   	| 
+|   **1.**		|   User click edit button 	| 
+|   **2.**		|   System goes to the edit page 	| 
+|   **3.**		|   User inputs their new contact information	| 
+|   **4.**		|   user click confirm button| 
+|   **5.**		|   System saves the new contact information and put it into the profile 	| 
+|   **Exceptions**		|   	| 
+
+
