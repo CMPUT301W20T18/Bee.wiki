@@ -18,6 +18,7 @@ Profile consist contact information and ratings of drivers.
 ### QR-Bucks
 QR code (abbreviated from Quick Response code) is the trademark for a type of matrix barcode (or two-dimensional barcode). A barcode is a machine-readable optical label that contains information about the item to which it is attached. In practice, QR codes often contain data for a locator, identifier, or tracker that points to a website or application.
 In this application: QR-Bucks is a convenient way for paying, by driver scanning the QR code on rider's phone.
+(References Wikipedia [QR Code](https://en.wikipedia.org/wiki/QR_code))
 | 内容 | 内容 |
 | ------ | ------ |
 | 内容 | 内容 |
