@@ -8,7 +8,7 @@
 |   **Flow:**		|   	| 
 |   **1.**		|   User inputs its username 	| 
 |   **2.**		|   User inputs its password	| 
-|   **3.**		|   user click sign in button, if they do not have a profile, app will first to let them choose between<br/> rider and driver, then save the information and create profile	| 
+|   **3.**		|   user click sign in button, if they do not have a profile, app will first to let them choose between rider and driver, then save the information and create profile	| 
 |   **4.**		|  user click sign in button, if they  have a profile, app will jump to their profile interface 	| 
 |   **Exceptions**		|   	| 
 
