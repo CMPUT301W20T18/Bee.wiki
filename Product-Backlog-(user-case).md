@@ -86,9 +86,9 @@
 |   **2.**		|   System will go to the interface of searching which consists a map the riders who sends the active request is indicate on the map and nearest rider	| 
 |   **4.**		|   Driver click the indicator on the map to see the profile of the rider and the suggest payment | 
 |   **5.**		|   if Driver wants to cancel, they can click cancel button 	| 
-|   **5.**		|   if Driver wants to cancel, they can click cancel button 	| 
-|   **5.**		|   if Driver wants to cancel, they can click cancel button 	| 
-|   **5.**		|   if Driver wants to cancel, they can click cancel button 	| 
+|   **5.**		|   System will go back to the profile page 	| 
+|   **5.**		|   if Driver wants to accept request, they can click accept button 	| 
+|   **5.**		|   System will go to the page which consists of   	| 
 |   **Exceptions**		|   	| 
 
 
