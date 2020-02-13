@@ -72,6 +72,12 @@
 |   **16.**		|   At request interface, Rider clicks cancelled| 
 |   **17.**		|   if the request has not accepted by driver, system will stop sending the message to the nearby driver and mark the status "cancelled"| 
 |   **18.**		|   if the request has  accepted by driver, system will send the message to the coupling driver and mark the status "cancelled"| 
+|   **19.**		|   After the ride is finished, the QR-bucks will automatically pop-out| 
+|   **20.**		|   After scanned by the driver, the System will go to the page that acknowledge the rider that the payment has been paid | 
+|   **21.**		|  Rider click ok button| 
+|   **22.**		|   System go to the rating page to let rider rate the driver 	| 
+|   **23.**		|   Rider click thumbs up\down 	| 
+|   **24.**		|   System go back to the profile page to start a new request 	| 
 |   **Exceptions**		|   	| 
 
 |   **User Case5**	|   **Accept Request**	|   
@@ -91,7 +97,9 @@
 |   **8.**		|   System will go to the page which consists of  map profile of the rider and suggested payments, the map will show the position and the destination of the rider	| 
 |   **9.**		|  After the trip is finished, the driver click the finished button 	| 
 |   **10.**		|   The system active the QR-Buck scanner function to scan the QR-Bucks to accept the payment 	| 
-|   **11.**		|   After scanning, system will acknowledge driver they have accepted the payment and go back to the profile page to start a new request acceptance	| 
+|   **11.**		|   After scanning, system will acknowledge driver they have accepted the payment 	| 
+|   **12.**		|   Driver click ok Button	|
+|   **11.**		|   System go back to the profile page to accept a new request 	| 
 |   **Exceptions**		|   	| 
 
 
