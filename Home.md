@@ -2,7 +2,7 @@ Welcome to the Bee wiki!
 This is the application that allows drivers to search for open and recent ride requests, and for riders to post requests for rides.
 
 ## Project Part II
-* [[Product Backlog]]
+* [[Product Backlog user case]]
 * [[User Interface Mockup]]
 * [[Storyboard Sequences]]
 * [[Object-Oriented Analysis]]
