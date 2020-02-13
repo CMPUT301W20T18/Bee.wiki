@@ -20,7 +20,7 @@
 |   **User Case2**	|   **Edit Profile**	|   
 |:-:	|---	|
 |  **Roles**	|  User (primary) 	| 
-|   **Goals**	|   User edit profile	|  
+|   **Goals**	|   User edit profile and save profile information	|  
 |   **Triggers**	|   User click the edit button to edit its contact information	| 
 |   **Precondition**	|   User knows its new contact information	|  
 |  **Post condition** 	|   User saves the contact information| 
@@ -35,7 +35,7 @@
 |   **User Case3**	|   **Search Profile**	|   
 |:-:	|---	|
 |  **Roles**	|  User (primary) 	| 
-|   **Goals**	|   User search profile	|  
+|   **Goals**	|   User search profile	and find corresponding profile|  
 |   **Triggers**	|   User click the search text boxes to search contact information	| 
 |   **Precondition**	|   User knows the username they wants to search	|  
 |  **Post condition** 	|   User find the contact information about the username they search| 
@@ -43,6 +43,20 @@
 |   **1.**		|   User click search text box 	|  
 |   **3.**		|   User inputs another user's username	| 
 |   **4.**		|   user click the relevant item on the result list | 
+|   **5.**		|   System jumps to the profile of the user's searching result 	| 
+|   **Exceptions**		|   	| 
+
+|   **User Case4**	|   **Post Request**	|   
+|:-:	|---	|
+|  **Roles**	|  Rider (primary) 	| 
+|   **Goals**	|   Rider post a request between two locations	|  
+|   **Triggers**	|   Rider click the request button to set the request, after input the starting point and destination, rider click confirm to generate a request	| 
+|   **Precondition**	|   Rider wants to post a request	|  
+|  **Post condition** 	|   Rider successfully post a request which is successfully saved into request list and can be searched by driver| 
+|   **Flow:**		|   	| 
+|   **1.**		|   User click request button 	|  
+|   **3.**		|   User inputs starting point and destination	| 
+|   **4.**		|   user click cancel button to cancel the request | 
 |   **5.**		|   System jumps to the profile of the user's searching result 	| 
 |   **Exceptions**		|   	| 
 
