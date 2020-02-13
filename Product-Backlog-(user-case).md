@@ -19,7 +19,7 @@
 
 |   **User Case2**	|   **Edit Profile**	|   
 |:-:	|---	|
-|  **Actors**	|  User (primary) 	| 
+|  **Roles**	|  User (primary) 	| 
 |   **Goals**	|   User edit profile	|  
 |   **Triggers**	|   User click the edit button to edit its contact information	| 
 |   **Precondition**	|   User knows its new contact information	|  
@@ -30,6 +30,20 @@
 |   **3.**		|   User inputs their new contact information	| 
 |   **4.**		|   user click confirm button| 
 |   **5.**		|   System saves the new contact information and put it into the profile 	| 
+|   **Exceptions**		|   	| 
+
+|   **User Case3**	|   **Search Profile**	|   
+|:-:	|---	|
+|  **Roles**	|  User (primary) 	| 
+|   **Goals**	|   User search profile	|  
+|   **Triggers**	|   User click the search text boxes to search contact information	| 
+|   **Precondition**	|   User knows the username they wants to search	|  
+|  **Post condition** 	|   User find the contact information about the username they search| 
+|   **Flow:**		|   	| 
+|   **1.**		|   User click search text box 	|  
+|   **3.**		|   User inputs another user's username	| 
+|   **4.**		|   user click the relevant item on the result list | 
+|   **5.**		|   System jumps to the profile of the user's searching result 	| 
 |   **Exceptions**		|   	| 
 
 
