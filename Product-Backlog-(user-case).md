@@ -54,29 +54,30 @@
 |  **Post condition** 	|   Rider successfully post a request which is successfully saved into request list and can be searched by driver| 
 |   **Flow:**		|   	| 
 |   **1.**		|   Rider click request button 	|
-|   **2.**		|   System generates an interface consists of a map, nearest driver and suggested payment 	|
+|   **2.**		|   System generates an interface consists of a map and two input boxes to input starting point and destination 	|
 |   **3.**		|  Rider can see driver's profile with contact information and ratings by clicking driver's profile photo 	|
-|   **4.**		|   Rider inputs starting point and destination	| 
-|   **5.**		|   if Rider wants to cancel request now, they can click cancel button to cancel the request | 
-|   **6.**		|   Rider clicks cancel button 	| 
+|   **4.**		|   Rider inputs starting point and destination	|  
+|   **6.**		|   Rider clicks confirm button 	| 
 |   **7.**		|   System jump back to the profile interface 	| 
 |   **8.**		|   if Rider confirm the request, Rider clicks confirm button 	| 
-|   **9.**		|   System generate an floating window that rider can edit the suggested payment| 
+|   **9.**		|   System generate an interface of suggested payment also, rider can input payment| 
 |   **10.**		|   Rider change/unchange the payment | 
-|   **11.**		|   if Rider want to cancel payment now, Rider click cancel button| 
-|   **12.**		|   System back to the profile page| 
-|   **13.**		|   if Rider confirm the payment, Rider click OK button| 
+|   **13.**		|   Rider click POST REQUEST button| 
 |   **14.**		|   System go to the request list by adding the request to the request list, indicate status waiting| 
-|   **15.**		|   if Rider want to cancel the the request after send the request, Rider click the request in the request list| 
+|   **15.**		|   if Rider want to cancel the the request after send the request, Rider click the cancel in the waiting interface| 
 |   **16.**		|   At request interface, Rider clicks cancelled| 
 |   **17.**		|   if the request has not accepted by driver, system will stop sending the message to the nearby driver and mark the status "cancelled"| 
-|   **18.**		|   if the request has  accepted by driver, system will send the message to the coupling driver and mark the status "cancelled"| 
-|   **19.**		|   After the ride is finished, the QR-bucks will automatically pop-out| 
+|   **18.**		|   the request has  accepted by driver, system will notify rider by the floating window| 
+|   **18.**		|   rider can choose START or IGNORE| 
+|   **18.**		|   if rider click ignore, the request will be cancelled by system automatically| 
+|   **18.**		|   if rider click START, system will go to an interface consists of a map and simple profile of driver| 
+|   **18.**		|   if rider click name of driver, they can see a detailed version pf profile| 
+|   **19.**		|   After the ride is finished, rider click confirm button the QR-bucks will automatically pop-out| 
 |   **20.**		|   After scanned by the driver, the System will go to the page that acknowledge the rider that the payment has been paid | 
 |   **21.**		|  Rider click ok button| 
 |   **22.**		|   System go to the rating page to let rider rate the driver 	| 
 |   **23.**		|   Rider click thumbs up\down 	| 
-|   **24.**		|   System go back to the profile page to start a new request 	| 
+|   **24.**		|   System go back to the main page 	| 
 |   **Exceptions**		|   	| 
 
 |   **User Case5**	|   **Accept Request**	|   
@@ -89,7 +90,7 @@
 |   **Flow:**		|   	| 
 |   **1.**		|   Driver click the driver button to accept the request 	|  
 |   **3.**		|   System will go to the interface of searching which consists list of request	| 
-|   **4.**		|   Driver click the request in the list to see the profile of the rider and the suggest payment | 
+|   **4.**		|   Driver click the request in the list to see the map and the suggest payment | 
 |   **5.**		|   if Driver wants to cancel, they can click cancel button 	| 
 |   **6.**		|   System will go back to the profile page 	| 
 |   **7.**		|   if Driver wants to accept request, they can click accept button 	| 
@@ -98,7 +99,7 @@
 |   **10.**		|   The system active the QR-Buck scanner function to scan the QR-Bucks to accept the payment 	| 
 |   **11.**		|   After scanning, system will acknowledge driver they have accepted the payment 	| 
 |   **12.**		|   Driver click ok Button	|
-|   **11.**		|   System go back to the profile page to accept a new request 	| 
+|   **13.**		|   System go to the page to ask whether to accept another request 	| 
 |   **Exceptions**		|   	| 
 
 
