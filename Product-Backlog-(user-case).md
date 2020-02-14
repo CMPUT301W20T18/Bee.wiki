@@ -88,8 +88,8 @@
 |  **Post condition** 	|   Driver send the rider to the destination| 
 |   **Flow:**		|   	| 
 |   **1.**		|   Driver click the driver button to accept the request 	|  
-|   **3.**		|   System will go to the interface of searching which consists a map the riders who sends the active request is indicate on the map and nearest rider	| 
-|   **4.**		|   Driver click the indicator on the map to see the profile of the rider and the suggest payment | 
+|   **3.**		|   System will go to the interface of searching which consists list of request	| 
+|   **4.**		|   Driver click the request in the list to see the profile of the rider and the suggest payment | 
 |   **5.**		|   if Driver wants to cancel, they can click cancel button 	| 
 |   **6.**		|   System will go back to the profile page 	| 
 |   **7.**		|   if Driver wants to accept request, they can click accept button 	| 
