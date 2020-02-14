@@ -68,16 +68,16 @@
 |   **16.**		|   At request interface, Rider clicks cancelled| 
 |   **17.**		|   if the request has not accepted by driver, system will stop sending the message to the nearby driver and mark the status "cancelled"| 
 |   **18.**		|   the request has  accepted by driver, system will notify rider by the floating window| 
-|   **18.**		|   rider can choose START or IGNORE| 
-|   **18.**		|   if rider click ignore, the request will be cancelled by system automatically| 
-|   **18.**		|   if rider click START, system will go to an interface consists of a map and simple profile of driver| 
-|   **18.**		|   if rider click name of driver, they can see a detailed version pf profile| 
-|   **19.**		|   After the ride is finished, rider click confirm button the QR-bucks will automatically pop-out| 
-|   **20.**		|   After scanned by the driver, the System will go to the page that acknowledge the rider that the payment has been paid | 
-|   **21.**		|  Rider click ok button| 
-|   **22.**		|   System go to the rating page to let rider rate the driver 	| 
-|   **23.**		|   Rider click thumbs up\down 	| 
-|   **24.**		|   System go back to the main page 	| 
+|   **19.**		|   rider can choose START or IGNORE| 
+|   **20.**		|   if rider click ignore, the request will be cancelled by system automatically| 
+|   **21.**		|   if rider click START, system will go to an interface consists of a map and simple profile of driver| 
+|   **22.**		|   if rider click name of driver, they can see a detailed version pf profile| 
+|   **23.**		|   After the ride is finished, rider click confirm button the QR-bucks will automatically pop-out| 
+|   **24.**		|   After scanned by the driver, the System will go to the page that acknowledge the rider that the payment has been paid | 
+|   **25.**		|  Rider click ok button| 
+|   **26.**		|   System go to the rating page to let rider rate the driver 	| 
+|   **27.**		|   Rider click thumbs up\down 	| 
+|   **28.**		|   System go back to the main page 	| 
 |   **Exceptions**		|   	| 
 
 |   **User Case5**	|   **Accept Request**	|   
