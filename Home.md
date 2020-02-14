@@ -1,12 +1,12 @@
 Welcome to the Bee wiki!
 This is the application that allows drivers to search for open and recent ride requests, and for riders to post requests for rides.
 ## Team members
-* Chuqiao Zhang [Chuqiao Zhang](https://github.com/chuqiaoZhang)
-* Lida Ling [lida9](https://github.com/lida9)
-* Yixian Lu [yixianLu](https://github.com/yixianLu)
-* Xiutong Jing [lansing213](https://github.com/lansing213)
-* Ruichen Chen [cccrrrccc](https://github.com/cccrrrccc)
-* Yongqin Jian [YongqinJian](https://github.com/YongqinJian)
+* Chuqiao Zhang - [ChuqiaoZhang](https://github.com/chuqiaoZhang)
+* Lida Ling - [lida9](https://github.com/lida9)
+* Yixian Lu - [yixianLu](https://github.com/yixianLu)
+* Xiutong Jing - [lansing213](https://github.com/lansing213)
+* Ruichen Chen - [cccrrrccc](https://github.com/cccrrrccc)
+* Yongqin Jian - [YongqinJian](https://github.com/YongqinJian)
 
 ## Project Part II
 * [Product Backlog (user interface)](https://github.com/CMPUT301W20T18/Bee/wiki/Product-Backlog-(user-case))
