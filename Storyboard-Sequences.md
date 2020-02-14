@@ -1,1 +1,1 @@
-![MockUpImage](https://drive.google.com/file/d/1WiTPAxB2p0PVVMJOXVNbJokgFFhKqqMg/view?usp=sharing)
+![](https://github.com/CMPUT301W20T18/Bee/blob/master/doc/images/part2Squence.png)
