@@ -126,7 +126,7 @@ The story point is counted as Fibonacci-like format: 0, 0.5, 1, 2, 3, 5, 8, 13, 
 |--------------|--------------------------------------------------------------------------------------------------------|
 | Description  | As a driver,  I want to accept a request I agree with and accept that offered payment upon completion. |
 | Rationale    | accept offer/request                                                                                   |
-| Story points | 1-2                                                                                                    |
+| Story points | 1-2                                                                                                   |
 | Risk Level   | middle                                                                                                 |
 
 |              | US 05.02.01                                               |
@@ -162,14 +162,14 @@ The story point is counted as Fibonacci-like format: 0, 0.5, 1, 2, 3, 5, 8, 13, 
 ## Location
 |              | US 07.01.01                                                                         |
 |--------------|-------------------------------------------------------------------------------------|
-| Description  | As a rider, I want to specify a start and end geo locations on a map for a request. |
+| Description  | As a rider, I want to specify a start and end geo-locations on a map for a request. |
 | Rationale    | show route on map                                                                   |
 | Story points | 5                                                                                   |
 | Risk Level   | high                                                                                |
 
 |              | US 07.02.01                                                                     |
 |--------------|---------------------------------------------------------------------------------|
-| Description  | As a driver, I want to view start and end geo locations on a map for a request. |
+| Description  | As a driver, I want to view start and end geo-locations on a map for a request. |
 | Rationale    | show route on map                                                               |
 | Story points | 3                                                                               |
 | Risk Level   | middle                                                                          |
