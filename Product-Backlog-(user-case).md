@@ -9,11 +9,10 @@
 |   **1.**		|   User inputs its username 	| 
 |   **2.**		|   User inputs its password	| 
 |   **3.**		|   user click sign in button| 
-|   **4.**		|   if user do not have a profile, System will first to let them input contact information then let then choose between driver and rider | 
+|   **4.**		|   if user do not have a profile, System will first to let them input contact information | 
 |   **5.**		|  user input contact information | 
-|   **6.**		|  user click driver/rider button | 
-|   **7.**		| system save the profile and goes to profile interface | 
-|   **8.**		|  if user  have a profile, app will just jump to their profile interface | 
+|   **6.**		| system save the profile and goes to profile interface | 
+|   **7.**		|  if user  have a profile, app will just jump to their profile interface | 
 |   **Exceptions**		|   	| 
 
 
@@ -50,7 +49,7 @@
 |:-:	|---	|
 |  **Roles**	|  Rider (primary) 	| 
 |   **Goals**	|   Rider post a request between two locations	|  
-|   **Triggers**	|   Rider click the request button to set the request, after input the starting point and destination, rider click confirm to generate a request	| 
+|   **Triggers**	|   Rider click the rider button to set the request, after input the starting point and destination, rider click confirm to generate a request	| 
 |   **Precondition**	|   Rider wants to post a request and know where they is and where they wants to go	|  
 |  **Post condition** 	|   Rider successfully post a request which is successfully saved into request list and can be searched by driver| 
 |   **Flow:**		|   	| 
@@ -88,7 +87,7 @@
 |   **Precondition**	|   Driver know how to drive a car and has the basic sense of direction	|  
 |  **Post condition** 	|   Driver send the rider to the destination| 
 |   **Flow:**		|   	| 
-|   **1.**		|   Driver click the search button to accept the request 	|  
+|   **1.**		|   Driver click the driver button to accept the request 	|  
 |   **3.**		|   System will go to the interface of searching which consists a map the riders who sends the active request is indicate on the map and nearest rider	| 
 |   **4.**		|   Driver click the indicator on the map to see the profile of the rider and the suggest payment | 
 |   **5.**		|   if Driver wants to cancel, they can click cancel button 	| 
