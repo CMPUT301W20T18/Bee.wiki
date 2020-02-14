@@ -76,7 +76,7 @@
 |   **24.**		|   After scanned by the driver, the System will go to the page that acknowledge the rider that the payment has been paid | 
 |   **25.**		|  Rider click ok button| 
 |   **26.**		|   System go to the rating page to let rider rate the driver 	| 
-|   **27.**		|   Rider click thumbs up\down 	| 
+|   **27.**		|   Rider click thumbs up/down 	| 
 |   **28.**		|   System go back to the main page 	| 
 |   **Exceptions**		|   	| 
 
@@ -85,8 +85,8 @@
 |  **Roles**	|  Driver (primary) 	| 
 |   **Goals**	|   Driver accepts the request post by the rider|  
 |   **Triggers**	|   Driver accept the request, get the corresponding rider and finish the request	| 
-|   **Precondition**	|   Driver know how to drive a car and has the basic sense of direction	|  
-|  **Post condition** 	|   Driver send the rider to the destination| 
+|   **Precondition**	|   Driver knows how to drive a car and has the basic sense of direction	|  
+|  **Post condition** 	|   Driver takes the rider to the destination| 
 |   **Flow:**		|   	| 
 |   **1.**		|   Driver click the driver button to accept the request 	|  
 |   **3.**		|   System will go to the interface of searching which consists list of request	| 
@@ -98,7 +98,7 @@
 |   **9.**		|  After the trip is finished, the driver click the finished button 	| 
 |   **10.**		|   The system active the QR-Buck scanner function to scan the QR-Bucks to accept the payment 	| 
 |   **11.**		|   After scanning, system will acknowledge driver they have accepted the payment 	| 
-|   **12.**		|   Driver click ok Button	|
+|   **12.**		|   Driver clicks checkmark Button	|
 |   **13.**		|   System go to the page to ask whether to accept another request 	| 
 |   **Exceptions**		|   	| 
 
