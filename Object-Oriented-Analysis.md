@@ -1,1 +1,1 @@
-![]([![301part2.png](https://i.postimg.cc/TwxP657g/301part2.png)](https://postimg.cc/zLdNwv1G))
+/Users/chuqiaozhang/Library/Containers/com.tencent.xinWeChat/Data/Library/Application Support/com.tencent.xinWeChat/2.0b4.0.9/cc3a89106243d2c59ee8f4da4944379d/Message/MessageTemp/3dd83176fec840f8759e12a16a9055db/Image/3781581712416_.pic_hd.jpg
