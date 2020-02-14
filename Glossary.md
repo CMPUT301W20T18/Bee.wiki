@@ -25,7 +25,7 @@ The status of the currently active request. Examples of status: the rider is wai
 A profile consists of contact information and ratings for a driver's profile.
 
 ### QR-Bucks
-QR code (abbreviated from Quick Response code) is the trademark for a type of matrix barcode (or two-dimensional barcode). A barcode is a machine-readable optical label that contains information about the item to which it is attached. In practice, QR codes often contain data for a locator, identifier, or tracker that points to a website or application.
+QR code (abbreviated from Quick Response code) is the trademark for a type of matrix barcode (or two-dimensional barcode). In practice, QR codes often contain data for a locator, identifier, or tracker that points to a website or application.
 In this application: QR-Bucks is a convenient way of paying. Driver scans the QR code on the rider's phone.
 (References Wikipedia [QR Code](https://en.wikipedia.org/wiki/QR_code))
 
