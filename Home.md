@@ -9,7 +9,7 @@ This is the application that allows drivers to search for open and recent ride r
 * Yongqin Jian - [YongqinJian](https://github.com/YongqinJian)
 
 ## Project Part II
-* [Product Backlog (user interface)](https://github.com/CMPUT301W20T18/Bee/wiki/Product-Backlog-(user-case))
+* [Product Backlog](https://github.com/CMPUT301W20T18/Bee/wiki/Product-Backlog)
 * [[User Interface Mockup]]
 * [[Storyboard Sequences]]
 * [[Object-Oriented Analysis]]
