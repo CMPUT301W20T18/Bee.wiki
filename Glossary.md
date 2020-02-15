@@ -48,3 +48,4 @@ The situation when the user is disconnected from the internet, which may not be 
 * [DiDi](https://www.didiglobal.com/)
 
 # License
+[Apache 2.0](https://github.com/CMPUT301W20T18/Bee/blob/master/LICENSE)
