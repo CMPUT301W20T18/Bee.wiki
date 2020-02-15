@@ -13,5 +13,5 @@ This is the application that allows drivers to search for open and recent ride r
 * [[User Interface Mockup]]
 * [[Storyboard Sequences]]
 * [[Object-Oriented Analysis]]
-* [[Glossary]]
+* [[Glossary and Information Sources]]
 * [[Work Distribution]]
