@@ -10,7 +10,7 @@
 | Work specification 	|   	Group members|
 |---	|---	|
 | US 03.01.01 US 03.02.01  US 03.03.01 用户profile	|  Chuqiao Zhang	| 
-| US 01.01.01 - US 01.06.01, US 01.08.01 rider发request到接单	|   	2人| 
-| US 08.01.01 US 08.02.01 生成二维码  扫码 点赞	|  	| 
-| driver 搜查 接单	|  	2人| 
-| rider被接单 送到	|  	| 
+| US 01.01.01 - US 01.06.01, US 01.08.01 rider发request到接单	| Lida Ling Chuqiao Zhang 	| 
+| US 08.01.01 US 08.02.01 生成二维码  扫码 点赞	|  Ruichen Chen	| 
+| driver 搜查 接单	| Xiutong Jing，  Yongqin Jian	| 
+| rider被接单 送到	|  Yixian Lu	| 
