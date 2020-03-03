@@ -19,6 +19,7 @@ The story point is counted as Fibonacci-like format: 0, 0.5, 1, 2, 3, 5, 8, 13, 
 | Rationale    | request ride given start and end positions                 |
 | Story points | 1                                                          |
 | Risk Level   | Middle                                                     |
+| Exception    |                                                            |
 
 |              | US 01.02.01                                                |
 |--------------|------------------------------------------------------------|
@@ -26,6 +27,8 @@ The story point is counted as Fibonacci-like format: 0, 0.5, 1, 2, 3, 5, 8, 13, 
 | Rationale    | check current request                                      |
 | Story points | 0.5                                                        |
 | Risk Level   | Low                                                        |
+| Exception    |                                                            |
+
 
 |              | US 01.03.01                                                  |
 |--------------|--------------------------------------------------------------|
@@ -33,6 +36,8 @@ The story point is counted as Fibonacci-like format: 0, 0.5, 1, 2, 3, 5, 8, 13, 
 | Rationale    | popup window for accepted request                            |
 | Story points | 3                                                            |
 | Risk Level   | middle                                                       |
+| Exception    |                                                              |
+
 
 |              | US 01.04.01                            |
 |--------------|----------------------------------------|
@@ -40,6 +45,8 @@ The story point is counted as Fibonacci-like format: 0, 0.5, 1, 2, 3, 5, 8, 13, 
 | Rationale    | delete current request                 |
 | Story points | 2                                      |
 | Risk Level   | middle                                 |
+| Exception    |                                        |
+
 
 |              | US 01.05.01                                                                        |
 |--------------|------------------------------------------------------------------------------------|
@@ -47,6 +54,7 @@ The story point is counted as Fibonacci-like format: 0, 0.5, 1, 2, 3, 5, 8, 13, 
 | Rationale    | provide driver's contact information                                               |
 | Story points | 2-3                                                                                |
 | Risk Level   | low                                                                                |
+| Exception    |                                                                                    |
 
 |              | US 01.06.01                                                                                           |
 |--------------|-------------------------------------------------------------------------------------------------------|
@@ -54,6 +62,7 @@ The story point is counted as Fibonacci-like format: 0, 0.5, 1, 2, 3, 5, 8, 13, 
 | Rationale    | provide price and enable to edit                                                                      |
 | Story points | 2                                                                                                     |
 | Risk Level   | low                                                                                                   |
+| Exception    |                                                                                    |
 
 |              | US 01.07.01                                                                   |
 |--------------|-------------------------------------------------------------------------------|
@@ -61,6 +70,7 @@ The story point is counted as Fibonacci-like format: 0, 0.5, 1, 2, 3, 5, 8, 13, 
 | Rationale    | set current request to complete and prompt payment                            |
 | Story points | 2                                                                             |
 | Risk Level   | middle                                                                        |
+| Exception    |                                                                                    |
 
 |              | US 01.08.01                                                       |
 |--------------|-------------------------------------------------------------------|
@@ -68,6 +78,7 @@ The story point is counted as Fibonacci-like format: 0, 0.5, 1, 2, 3, 5, 8, 13, 
 | Rationale    | delete an accepted request before pick up                         |
 | Story points | 1                                                                 |
 | Risk Level   | middle                                                            |
+| Exception    |                                                                                    |
 
 |              | US 1.10.01                                                  |
 |--------------|-------------------------------------------------------------|
@@ -75,6 +86,7 @@ The story point is counted as Fibonacci-like format: 0, 0.5, 1, 2, 3, 5, 8, 13, 
 | Rationale    | see driver's profile and rating                             |
 | Story points | 2                                                           |
 | Risk Level   | low                                                         |
+| Exception    |                                                                                    |
 
 |              | US 1.11.01                                                                        |
 |--------------|-----------------------------------------------------------------------------------|
@@ -82,6 +94,7 @@ The story point is counted as Fibonacci-like format: 0, 0.5, 1, 2, 3, 5, 8, 13, 
 | Rationale    | rate driver                                                                       |
 | Story points | 1                                                                                 |
 | Risk Level   | middle                                                                            |
+| Exception    |                                                                                    |
 
 ## Status
 |              | US 02.01.01                                                                       |
@@ -90,6 +103,7 @@ The story point is counted as Fibonacci-like format: 0, 0.5, 1, 2, 3, 5, 8, 13, 
 | Rationale    | check my request                                                                  |
 | Story points | 3-5                                                                               |
 | Risk Level   | middle                                                                            |
+| Exception    |                                                                                    |
 
 ## User Profile
 |              | US 03.01.01                                                                      |
@@ -98,6 +112,7 @@ The story point is counted as Fibonacci-like format: 0, 0.5, 1, 2, 3, 5, 8, 13, 
 | Rationale    | show my profile with a unique name and contact info                              |
 | Story points | 5                                                                                |
 | Risk Level   | high                                                                             |
+| Exception    |                                                                                    |
 
 |              | US 03.02.01                                                      |
 |--------------|------------------------------------------------------------------|
@@ -105,6 +120,7 @@ The story point is counted as Fibonacci-like format: 0, 0.5, 1, 2, 3, 5, 8, 13, 
 | Rationale    | edit profile                                                     |
 | Story points | 5-13                                                             |
 | Risk Level   | high                                                             |
+| Exception    |                                                                                    |
 
 |              | US 03.03.01                                                                                                |
 |--------------|------------------------------------------------------------------------------------------------------------|
@@ -112,6 +128,7 @@ The story point is counted as Fibonacci-like format: 0, 0.5, 1, 2, 3, 5, 8, 13, 
 | Rationale    | retrieve a user's profile                                                                                  |
 | Story points | 5                                                                                                        |
 | Risk Level   | high                                                                                                       |
+| Exception    |                                                                                    |
 
 ## Searching
 |              | US 04.01.01                                                                 |
@@ -120,6 +137,7 @@ The story point is counted as Fibonacci-like format: 0, 0.5, 1, 2, 3, 5, 8, 13, 
 | Rationale    | browse and redirect to target request                                       |
 | Story points | 5                                                                           |
 | Risk Level   | high                                                                        |
+| Exception    |                                                                                    |
 
 ## Accepting
 |              | US 05.01.01                                                                                            |
@@ -128,6 +146,7 @@ The story point is counted as Fibonacci-like format: 0, 0.5, 1, 2, 3, 5, 8, 13, 
 | Rationale    | accept offer/request                                                                                   |
 | Story points | 1-2                                                                                                   |
 | Risk Level   | middle                                                                                                 |
+| Exception    |                                                                                    |
 
 |              | US 05.02.01                                               |
 |--------------|-----------------------------------------------------------|
@@ -135,6 +154,7 @@ The story point is counted as Fibonacci-like format: 0, 0.5, 1, 2, 3, 5, 8, 13, 
 | Rationale    | check current valid request                               |
 | Story points | 1-2                                                       |
 | Risk Level   | low                                                       |
+| Exception    |                                                                                    |
 
 |              | US 05.03.01                                                       |
 |--------------|-------------------------------------------------------------------|
@@ -142,6 +162,7 @@ The story point is counted as Fibonacci-like format: 0, 0.5, 1, 2, 3, 5, 8, 13, 
 | Rationale    | popup notice when offer accepted                                  |
 | Story points | 1-2                                                               |
 | Risk Level   | low                                                               |
+| Exception    |                                                                                    |
 
 ## Offline behaviour
 |              | US 06.01.01                                                                 |
@@ -150,6 +171,7 @@ The story point is counted as Fibonacci-like format: 0, 0.5, 1, 2, 3, 5, 8, 13, 
 | Rationale    | check accepted request offline                                              |
 | Story points | 2-3                                                                         |
 | Risk Level   | middle                                                                      |
+| Exception    |                                                                                    |
 
 |              | US 06.02.01                                                          |
 |--------------|----------------------------------------------------------------------|
@@ -157,6 +179,7 @@ The story point is counted as Fibonacci-like format: 0, 0.5, 1, 2, 3, 5, 8, 13, 
 | Rationale    | check request offline                                                |
 | Story points | 1-2                                                                  |
 | Risk Level   | middle                                                               |
+| Exception    |                                                                                    |
 
 
 ## Location
@@ -166,6 +189,7 @@ The story point is counted as Fibonacci-like format: 0, 0.5, 1, 2, 3, 5, 8, 13, 
 | Rationale    | show route on map                                                                   |
 | Story points | 5                                                                                   |
 | Risk Level   | high                                                                                |
+| Exception    |                                                                                    |
 
 |              | US 07.02.01                                                                     |
 |--------------|---------------------------------------------------------------------------------|
@@ -173,6 +197,7 @@ The story point is counted as Fibonacci-like format: 0, 0.5, 1, 2, 3, 5, 8, 13, 
 | Rationale    | show route on map                                                               |
 | Story points | 3                                                                               |
 | Risk Level   | middle                                                                          |
+| Exception    |                                                                                    |
 
 ## Payment
 |              | US 08.01.01                                                                         |
@@ -181,6 +206,7 @@ The story point is counted as Fibonacci-like format: 0, 0.5, 1, 2, 3, 5, 8, 13, 
 | Rationale    | generate QR code for payment                                                        |
 | Story points | 2                                                                                   |
 | Risk Level   | middle                                                                              |
+| Exception    |                                                                                    |
 
 |              | US 08.02.01                                                 |
 |--------------|-------------------------------------------------------------|
@@ -188,3 +214,4 @@ The story point is counted as Fibonacci-like format: 0, 0.5, 1, 2, 3, 5, 8, 13, 
 | Rationale    | scan QR code                                                |
 | Story points | 1                                                           |
 | Risk Level   | low                                                         |
+| Exception    |                                                             |
