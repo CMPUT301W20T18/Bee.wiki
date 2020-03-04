@@ -214,4 +214,4 @@ The story point is counted as Fibonacci-like format: 0, 0.5, 1, 2, 3, 5, 8, 13, 
 | Rationale    | scan QR code                                                |
 | Story points | 1                                                           |
 | Risk Level   | low                                                         |
-| Exception    | User's QR code is invalid                                   |
+| Exception    | Rider's QR code is invalid                                   |
