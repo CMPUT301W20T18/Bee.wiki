@@ -1,6 +1,6 @@
 Welcome to the Bee wiki!
 This is the application that allows drivers to search for open and recent ride requests, and for riders to post requests for rides.
-## Team members
+## Team Members
 * Chuqiao Zhang - [ChuqiaoZhang](https://github.com/chuqiaoZhang)
 * Lida Ling - [lida9](https://github.com/lida9)
 * Yixian Lu - [yixianLu](https://github.com/yixianLu)
@@ -14,4 +14,13 @@ This is the application that allows drivers to search for open and recent ride r
 * [[Storyboard Sequences]]
 * [[Object-Oriented Analysis]]
 * [[Glossary and Information Sources]]
+* [[Work Distribution]]
+
+## Project Part III
+* [Product Backlog](https://github.com/CMPUT301W20T18/Bee/wiki/Product-Backlog)
+* [[User Interface Mockup]]
+* [[Storyboard Sequences]]
+* [[Object-Oriented Analysis]]
+* [[Glossary and Information Sources]]
+* [[Sprint Planning and Reviews]]
 * [[Work Distribution]]
