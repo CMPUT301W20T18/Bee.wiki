@@ -34,7 +34,7 @@ The story point is counted as Fibonacci-like format: 0, 0.5, 1, 2, 3, 5, 8, 13, 
 |--------------|--------------------------------------------------------------|
 | Description  | As a rider, I want to be notified if my request is accepted. |
 | Rationale    | popup window for accepted request                            |
-| Story points | 1                                                            |
+| Story points | 2                                                            |
 | Risk Level   | low                                                       |
 | Exception    |                                                              |
 
