@@ -17,15 +17,15 @@ The story point is counted as Fibonacci-like format: 0, 0.5, 1, 2, 3, 5, 8, 13, 
 |--------------|------------------------------------------------------------|
 | Description  | As a rider, I want to request rides between two locations. |
 | Rationale    | request ride given start and end positions                 |
-| Story points | 1                                                          |
-| Risk Level   | Middle                                                     |
+| Story points | 5                                                          |
+| Risk Level   | high                                                     |
 | Exception    |                                                            |
 
 |              | US 01.02.01                                                |
 |--------------|------------------------------------------------------------|
 | Description  | As a rider, I want to see the current request I have open. |
 | Rationale    | check current request                                      |
-| Story points | 0.5                                                        |
+| Story points | 1                                                        |
 | Risk Level   | Low                                                        |
 | Exception    |                                                            |
 
@@ -34,8 +34,8 @@ The story point is counted as Fibonacci-like format: 0, 0.5, 1, 2, 3, 5, 8, 13, 
 |--------------|--------------------------------------------------------------|
 | Description  | As a rider, I want to be notified if my request is accepted. |
 | Rationale    | popup window for accepted request                            |
-| Story points | 3                                                            |
-| Risk Level   | middle                                                       |
+| Story points | 1                                                            |
+| Risk Level   | low                                                       |
 | Exception    |                                                              |
 
 
@@ -76,7 +76,7 @@ The story point is counted as Fibonacci-like format: 0, 0.5, 1, 2, 3, 5, 8, 13, 
 |--------------|-------------------------------------------------------------------|
 | Description  | As a rider, I want to cancel a ride before the rider picks me up. |
 | Rationale    | delete an accepted request before pick up                         |
-| Story points | 1                                                                 |
+| Story points | 2                                                                 |
 | Risk Level   | middle                                                            |
 | Exception    |                                                                                    |
 
@@ -101,7 +101,7 @@ The story point is counted as Fibonacci-like format: 0, 0.5, 1, 2, 3, 5, 8, 13, 
 |--------------|-----------------------------------------------------------------------------------|
 | Description  | As a rider or driver, I want to see the status of a request that I am involved in |
 | Rationale    | check my request                                                                  |
-| Story points | 3-5                                                                               |
+| Story points | 3                                                                               |
 | Risk Level   | middle                                                                            |
 | Exception    |                                                                                    |
 
