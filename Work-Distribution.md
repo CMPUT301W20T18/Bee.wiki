@@ -6,7 +6,7 @@
 | User Interface MockUp, Story Board Sequence 	|   Chuqiao Zhang, Lida Ling	| 
 |  Object-Oriented Analysis 	|   Xiutong Jing, Ruichen Chen 	| 
 
-##### meeting 2020-2-26 scrum
+##### meeting 2020-2-26 scrum sprint planning
 | Work specification 	|   	Group members|
 |---	|---	|
 | US 03.01.01, US 03.02.01, US 03.03.01, US 03.02.01,  user's login and profile	|  Chuqiao Zhang	| 
