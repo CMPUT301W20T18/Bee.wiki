@@ -18,7 +18,7 @@ The story point is counted as Fibonacci-like format: 0, 0.5, 1, 2, 3, 5, 8, 13, 
 |--------------|------------------------------------------------------------|
 | Description  | As a rider, I want to request rides between two locations. |
 | Rationale    | request ride given start and end positions                 |
-| Story points | 5                                                          |
+| Story points | 7                                                          |
 | Risk Level   | high                                                     |
 | Exception    |                                                            |
 
@@ -53,8 +53,8 @@ The story point is counted as Fibonacci-like format: 0, 0.5, 1, 2, 3, 5, 8, 13, 
 |--------------|------------------------------------------------------------------------------------|
 | Description  | As a rider, I want to be able to phone or email the driver who accepted a request. |
 | Rationale    | provide driver's contact information                                               |
-| Story points | 2-3                                                                                |
-| Risk Level   | low                                                                                |
+| Story points | 3                                                                                |
+| Risk Level   | middle                                                                                |
 | Exception    |                                                                                    |
 
 |              | US 01.06.01                                                                                           |
@@ -146,7 +146,7 @@ The story point is counted as Fibonacci-like format: 0, 0.5, 1, 2, 3, 5, 8, 13, 
 |--------------|--------------------------------------------------------------------------------------------------------|
 | Description  | As a driver,  I want to accept a request I agree with and accept that offered payment upon completion. |
 | Rationale    | accept offer/request                                                                                   |
-| Story points | 1-2                                                                                                   |
+| Story points | 2                                                                                                   |
 | Risk Level   | middle                                                                                                 |
 | Exception    |                                                                                    |
 
