@@ -1,4 +1,4 @@
-## Part 3
+## Part 2
 
 
 ![](https://github.com/CMPUT301W20T18/Bee/blob/master/doc/images/part2Squence.png)
