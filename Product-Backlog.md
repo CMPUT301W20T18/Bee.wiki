@@ -113,8 +113,8 @@ The story point is counted as Fibonacci-like format: 0, 0.5, 1, 2, 3, 5, 8, 13, 
 | Rationale    | show my profile with a unique name and contact info                              |
 | Story points | 5                                                                                |
 | Risk Level   | high                                                                             |
-| Exception    |not showing current user, username already taken
-                                                                                    |
+| Exception    |
+ |1|not showing current user, username already taken|                                                                                   |
 
 |              | US 03.02.01                                                      |
 |--------------|------------------------------------------------------------------|
@@ -122,7 +122,8 @@ The story point is counted as Fibonacci-like format: 0, 0.5, 1, 2, 3, 5, 8, 13, 
 | Rationale    | edit profile                                                     |
 | Story points | 5                                                                |
 | Risk Level   | middle                                                           |
-| Exception    | user inputs invalid email or phone number                                                                                  |
+| Exception    |                          |                                        |
+|1|user inputs invalid email or phone number|
 
 |              | US 03.03.01                                                                                                |
 |--------------|------------------------------------------------------------------------------------------------------------|
