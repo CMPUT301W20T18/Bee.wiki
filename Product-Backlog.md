@@ -204,7 +204,7 @@ The story point is counted as Fibonacci-like format: 0, 0.5, 1, 2, 3, 5, 8, 13, 
 |--------------|-------------------------------------------------------------------------------------|
 | Description  | As a rider I wish to generate a QR-Bucks QR Code for my driver to scan to pay them. |
 | Rationale    | generate QR code for payment                                                        |
-| Story points | 2                                                                                   |
+| Story points | 4                                                                                   |
 | Risk Level   | middle                                                                              |
 | Exception    |                                                                                    |
 
@@ -212,6 +212,6 @@ The story point is counted as Fibonacci-like format: 0, 0.5, 1, 2, 3, 5, 8, 13, 
 |--------------|-------------------------------------------------------------|
 | Description  | As a driver I want to scan my rider's QR-Bucks to get paid! |
 | Rationale    | scan QR code                                                |
-| Story points | 1                                                           |
+| Story points | 4                                                           |
 | Risk Level   | low                                                         |
 | Exception    | Rider's QR code is invalid                                   |
