@@ -1,4 +1,4 @@
-##### meeting 2020-3-13  working info
+##### 2020-3-13  working info
 | Done 	|   	Group members|
 |---	|---	|
 | US 03.01.01, US 03.02.01, US 03.03.01 app login and signup, users info management|  Chuqiao Zhang	| 
