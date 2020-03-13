@@ -92,7 +92,7 @@ The story point is counted as Fibonacci-like format: 0, 0.5, 1, 2, 3, 5, 8, 13, 
 |--------------|-----------------------------------------------------------------------------------|
 | Description  | As a rider, I want to rate a driver for his/her service thumbs up or thumbs down. |
 | Rationale    | rate driver                                                                       |
-| Story points | 1                                                                                 |
+| Story points | 2                                                                                 |
 | Risk Level   | middle                                                                            |
 | Exception    |                                                                                    |
 
