@@ -85,7 +85,7 @@ The story point is counted as Fibonacci-like format: 0, 0.5, 1, 2, 3, 5, 8, 13, 
 |--------------|-------------------------------------------------------------|
 | Description  | As a rider, I want to see the driver's profile and ratings. |
 | Rationale    | see driver's profile and rating                             |
-| Story points | 2                                                           |
+| Story points | 3                                                           |
 | Risk Level   | low                                                         |
 | Exception    |                                                                                    |
 
@@ -120,8 +120,8 @@ The story point is counted as Fibonacci-like format: 0, 0.5, 1, 2, 3, 5, 8, 13, 
 |--------------|------------------------------------------------------------------|
 | Description  | As a user, I want to edit the contact information in my profile. |
 | Rationale    | edit profile                                                     |
-| Story points | 5-13                                                             |
-| Risk Level   | high                                                             |
+| Story points | 5                                                                |
+| Risk Level   | middle                                                           |
 | Exception    | user inputs invalid email or phone number                                                                                  |
 
 |              | US 03.03.01                                                                                                |
@@ -154,7 +154,7 @@ The story point is counted as Fibonacci-like format: 0, 0.5, 1, 2, 3, 5, 8, 13, 
 |--------------|-----------------------------------------------------------|
 | Description  | As a driver, I want to view the currently active request. |
 | Rationale    | check current valid request                               |
-| Story points | 1-2                                                       |
+| Story points | 1.                                                        |
 | Risk Level   | low                                                       |
 | Exception    |                                                                                    |
 
@@ -162,7 +162,7 @@ The story point is counted as Fibonacci-like format: 0, 0.5, 1, 2, 3, 5, 8, 13, 
 |--------------|-------------------------------------------------------------------|
 | Description  | As a driver, I want to be notified if my ride offer was accepted. |
 | Rationale    | popup notice when offer accepted                                  |
-| Story points | 1-2                                                               |
+| Story points | 2                                                                 |
 | Risk Level   | low                                                               |
 | Exception    |                                                                                    |
 
@@ -171,7 +171,7 @@ The story point is counted as Fibonacci-like format: 0, 0.5, 1, 2, 3, 5, 8, 13, 
 |--------------|-----------------------------------------------------------------------------|
 | Description  | As a driver, I want to see requests that I already accepted while offline. |
 | Rationale    | check accepted request offline                                              |
-| Story points | 2-3                                                                         |
+| Story points | 2                                                                           |
 | Risk Level   | middle                                                                      |
 | Exception    |                                                                                    |
 
@@ -179,7 +179,7 @@ The story point is counted as Fibonacci-like format: 0, 0.5, 1, 2, 3, 5, 8, 13, 
 |--------------|----------------------------------------------------------------------|
 | Description  | As a rider, I want to see the current request, even if I am offline. |
 | Rationale    | check request offline                                                |
-| Story points | 1-2                                                                  |
+| Story points | 2                                                                    |
 | Risk Level   | middle                                                               |
 | Exception    |                                                                                    |
 
