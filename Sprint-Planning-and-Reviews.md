@@ -1,10 +1,10 @@
-##### 2020-2-12  scrum info
+#### 2020-2-12  scrum info
 divide basic work about project preparation
 
-##### 2020-2-19  info
+#### 2020-2-19  info
 skip meeting because of reading week
 
-##### 2020-2-26  scrum info
+#### 2020-2-26  scrum info
 meeting is to plan for the part3 working division, this is the initial work distribution<br />
 <br />Chuqiao Zhang: Sign in and Log in<br />
 Lida Ling & ChuqiaoZhang: Rider (post request to driver accept request)<br />
@@ -12,7 +12,7 @@ Yixian Lu: Rider(driver accept request to QR Bucks)<br />
 Yongqin Jian & Xiutong Jing: Driver(search request to QR Bucks)<br />
 Ruichen Chen: QR Bucks and rating<br />
 
-##### 2020-3-4  scrum info
+#### 2020-3-4  scrum info
 meeting is to check everyone's working process<br />
 <br />
 Sign in and Log in part is half finished<br />
@@ -25,7 +25,7 @@ Due to work load, work distribution changed <br />
 Chuqiao Zhang: Sign in and Log in<br />
 Lida Ling: Rider (post request to driver accept request)<br />
 
-##### 2020-3-11  scrum info
+#### 2020-3-11  scrum info
 meeting is to check everyone's working process, informal demo to TA, get feedback and clarification<br />
 <br />
 Sign up and login about to finish, there are some small bugs<br />
@@ -35,7 +35,7 @@ QR bucks finished<br />
 Driver working in process<br />
 
 
-##### 2020-3-13  working info
+#### 2020-3-13  working info
 | Done 	|   	Group members|
 |---	|---	|
 | US 03.01.01, US 03.02.01, US 03.03.01 app login and signup, users info management|  Chuqiao Zhang	| 
