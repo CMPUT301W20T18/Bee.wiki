@@ -1,4 +1,4 @@
-##### meeting 2020-2-12 scrum
+##### meeting 2020-2-12 preparation
 
 | Work specification 	|   	Group members|
 |---	|---	|
@@ -6,7 +6,7 @@
 | User Interface MockUp, Story Board Sequence 	|   Chuqiao Zhang, Lida Ling	| 
 |  Object-Oriented Analysis 	|   Xiutong Jing, Ruichen Chen 	| 
 
-##### meeting 2020-2-26 scrum sprint planning
+##### meeting 2020-2-26 half way check point
 | Work specification 	|   	Group members|
 |---	|---	|
 | US 03.01.01, US 03.02.01, US 03.03.01 app login and signup, users info management|  Chuqiao Zhang	| 
