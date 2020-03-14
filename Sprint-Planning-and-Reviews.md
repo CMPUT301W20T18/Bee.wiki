@@ -1,3 +1,40 @@
+##### 2020-2-12  scrum info
+divide basic work about project preparation
+
+##### 2020-2-19  info
+skip meeting because of reading week
+
+##### 2020-2-26  scrum info
+meeting is to plan for the part3 working division this is the initial work distribution<br />
+<br />Chuqiao Zhang: Sign in and Log in<br />
+Lida Ling & ChuqiaoZhang: Rider (post request to driver accept request)<br />
+Yixian Lu: Rider(driver accept request to QR Bucks)<br />
+Yongqin Jian & Xiutong Jing: Driver(search request to QR Bucks)<br />
+Ruichen Chen: QR Bucks and rating<br />
+
+##### 2020-3-4  scrum info
+meeting is to check everyone's working process<br />
+<br />
+Sign in and Log in part is half finished<br />
+Rider (post request to driver accept request) draw route part and money prediction done, try to store the route to the database<br />
+Rider(driver accept request to QR Bucks) adding the pop up for driver simplified profile<br />
+QR bucks working in process<br />
+Driver working in process<br />
+
+Due to work load, work distribution changed 
+Chuqiao Zhang: Sign in and Log in
+Lida Ling: Rider (post request to driver accept request)
+
+##### 2020-3-11  scrum info
+meeting is to check everyone's working process, informal demo to TA<br />
+<br />
+Sign in log in about to finish, there are some small bugs<br />
+Rider (post request to driver accept request) finished<br />
+Rider(driver accept request to QR Bucks) draw route finished, try to pull the request from the firebase<br />
+QR bucks finished<br />
+Driver working in process<br />
+
+
 ##### 2020-3-13  working info
 | Done 	|   	Group members|
 |---	|---	|
