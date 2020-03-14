@@ -20,13 +20,13 @@ Rider (post request to driver accept request) draw route part and money predicti
 Rider(driver accept request to QR Bucks) adding the pop up for driver simplified profile<br />
 QR bucks working in process<br />
 Driver working in process<br />
-
-Due to work load, work distribution changed 
-Chuqiao Zhang: Sign in and Log in
-Lida Ling: Rider (post request to driver accept request)
+<br />
+Due to work load, work distribution changed <br />
+Chuqiao Zhang: Sign in and Log in<br />
+Lida Ling: Rider (post request to driver accept request)<br />
 
 ##### 2020-3-11  scrum info
-meeting is to check everyone's working process, informal demo to TA<br />
+meeting is to check everyone's working process, informal demo to TA, get feedback and clarification<br />
 <br />
 Sign in log in about to finish, there are some small bugs<br />
 Rider (post request to driver accept request) finished<br />
