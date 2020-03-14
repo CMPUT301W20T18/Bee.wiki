@@ -12,7 +12,7 @@ This is the application that allows drivers to search for open and recent ride r
 * [Product Backlog](https://github.com/CMPUT301W20T18/Bee/wiki/Product-Backlog)
 * [[User Interface Mockup]]
 * [[Storyboard Sequences]]
-* [Object-Oriented Analysis](https://github.com/CMPUT301W20T18/Bee/wiki/Object-Oriented-Analysis#part-3-uml----which-we-already-implemented-on-android)
+* [[Object-Oriented Analysis]]
 * [[Glossary and Information Sources]]
 * [[Work Distribution]]
 
@@ -20,7 +20,7 @@ This is the application that allows drivers to search for open and recent ride r
 * [Product Backlog](https://github.com/CMPUT301W20T18/Bee/wiki/Product-Backlog)
 * [[User Interface Mockup]]
 * [[Storyboard Sequences]]
-* [[Object-Oriented Analysis]]
+* [Object-Oriented Analysis](https://github.com/CMPUT301W20T18/Bee/wiki/Object-Oriented-Analysis#part-3-uml----which-we-already-implemented-on-android)
 * [[Glossary and Information Sources]]
 * [[Sprint Planning and Reviews]]
 * [[Work Distribution]]
