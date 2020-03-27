@@ -138,7 +138,7 @@ The story point is counted as Fibonacci-like format: 0, 0.5, 1, 2, 3, 5, 8, 13, 
 |--------------|-----------------------------------------------------------------------------|
 | Description  | As a driver, I want to browse and search for open requests by geo-location. |
 | Rationale    | Driver wants to select requests based on geo-location.                         |
-| Story points | 5                                                                           |
+| Story points | 8                                                                           |
 | Risk Level   | high                                                                        |
 | Exception    |                                                                                    |
 
