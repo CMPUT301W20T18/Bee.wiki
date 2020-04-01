@@ -32,4 +32,4 @@ This is the application that allows drivers to search for open and recent ride r
 * [Object-Oriented Analysis](https://github.com/CMPUT301W20T18/Bee/wiki/Object-Oriented-Analysis#part-3-uml----which-we-already-implemented-on-android)
 * [[Glossary and Information Sources]]
 * [[Sprint Planning and Reviews]]
-* [[Work Distribution]]
+* [Work Distribution](https://github.com/CMPUT301W20T18/Bee/wiki/Work-distribution-part-IV)
