@@ -14,7 +14,7 @@ This is the application that allows drivers to search for open and recent ride r
 * [[Storyboard Sequences]]
 * [[Object-Oriented Analysis]]
 * [[Glossary and Information Sources]]
-* [[Work Distribution]]
+* [Work Distribution](https://github.com/CMPUT301W20T18/Bee/wiki/Work-distribution-II)
 
 ## Project Part III
 * [Product Backlog](https://github.com/CMPUT301W20T18/Bee/wiki/Product-Backlog)
