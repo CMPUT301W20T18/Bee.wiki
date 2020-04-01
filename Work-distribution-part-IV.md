@@ -3,6 +3,6 @@
 | US 03.01.01, US 03.02.01, US 03.03.01 app login and signup, users info management|  Chuqiao Zhang	| 
 | US 01.01.01 - US 01.06.01,  US 01.08.01, US 02.01.01, US 06.02.01, US 07.01.01, rider release request - driver choose the request	| Lida Ling	| 
 | US 08.01.01, US 08.02.01, US 1.11.01, generate QR code,scan QR code and rate 	|  Ruichen Chen	| 
-| US 04.01.01 enalbe search functions by geo location	| Yongqin Jian	| 
+| US 04.01.01 US 05.02.01 enalbe search functions by geo location	| Yongqin Jian	| 
 | US 01.05.01, US 01.07.01, US 1.10.01, US 03.03.01, US 07.01.01 rider confirms the driver accept the request - rider was sent to destination	|  Yixian Lu	| 
-| US 07.02.01, US 05.01.01, US 05.02.01, US 05.03.01 driver wait for request confirmation- driver receive the response | Xiutong Jing |
+| US 07.02.01, US 05.01.01, US 05.03.01, US02.01.01 driver wait for request confirmation- driver receive the response | Xiutong Jing |
