@@ -27,7 +27,7 @@ This is the application that allows drivers to search for open and recent ride r
 
 ## Project Part IV
 * [Product Backlog](https://github.com/CMPUT301W20T18/Bee/wiki/Product-Backlog)
-* [User Interface Mockup](https://github.com/CMPUT301W20T18/Bee/wiki/User-Interface-Mockup#part-3)
+* [User Interface Mockup](https://github.com/CMPUT301W20T18/Bee/wiki/User-Interface-Mockup#part-4)
 * [Storyboard Sequences](https://github.com/CMPUT301W20T18/Bee/wiki/Storyboard-Sequences#part-3)
 * [Object-Oriented Analysis](https://github.com/CMPUT301W20T18/Bee/wiki/Object-Oriented-Analysis#part-3-uml----which-we-already-implemented-on-android)
 * [[Glossary and Information Sources]]
