@@ -43,3 +43,18 @@ Driver working in process<br />
 | US 08.01.01 generate QR code,scan QR code and rate 	|  Ruichen Chen	| 
 |  Unknown driver search for request and choose request to accept	| Xiutong Jing, Yongqin Jian	| 
 | US 01.05.01,  US 1.10.01,  US 07.01.01 rider confirms the driver accept the request - rider was sent to destination	|  Yixian Lu	| 
+
+#### 2020-3-18  scrum info
+Demo on the google handout on project part 3
+Debug login part, add scroll to the login
+Wallet and rating system add to QR bucks
+Drag information from the online request after the confirmation of the request of Rider
+Request system is added to driver part
+
+#### 2020-3-25  scrum info
+Request system and Search System are finished and added to driver part
+Add extra convenient method to the searching for location
+Adding confirmation finished and cancel part to the Rider after confirmation of the request
+
+#### 2020-4-1 scrum info
+DEMO
