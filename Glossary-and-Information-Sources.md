@@ -40,7 +40,6 @@ The situation when the user is disconnected from the internet, which may not be 
 
 # References
 * [AndroidStudio classes API](https://developer.android.com/reference/classes.html)
-* [clans floating Button](https://github.com/Clans/FloatingActionButton)
 * More To Come
 
 # CompetitiveProduct
