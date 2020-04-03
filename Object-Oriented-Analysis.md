@@ -5,3 +5,4 @@
 ## Part 4 UML (Data & Domain layer)
 ![](https://github.com/CMPUT301W20T18/Bee/blob/master/doc/images/301%20part4%20Object%20Oriented%20Analysis(Data%20layer).png)
 ## Part 4 UML (UI layer)
+![](https://github.com/CMPUT301W20T18/Bee/blob/master/doc/images/part3UI.png)
